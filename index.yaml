@@ -1,0 +1,27 @@
+apiVersion: v1
+entries:
+  weather-app-chart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-06-05T18:50:26.613792259+03:00"
+    dependencies:
+    - name: mysql
+      repository: https://charts.bitnami.com/bitnami
+      version: '>=12.0.0'
+    - name: auth-chart
+      repository: file://charts/auth-chart
+      version: 0.1.0
+    - name: weather-chart
+      repository: file://charts/weather-chart
+      version: 0.1.0
+    - name: ui-chart
+      repository: file://charts/ui-chart
+      version: 0.1.0
+    description: A Helm chart for Kubernetes
+    digest: f127ce717e7d15d6ac44f70188c75400639f3ca3b54371f324e571b9e9699ae1
+    name: weather-app-chart
+    type: application
+    urls:
+    - https://Youssef11gaber10.github.io/gaber-helm-charts/local-weather-app-chart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-06-05T18:50:26.60556655+03:00"
